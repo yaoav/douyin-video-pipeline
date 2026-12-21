@@ -1,0 +1,18 @@
+# 运行数据（含登录态、视频、转写稿、模型、解析结果）
+workspace/
+.env
+*.mp4
+*.wav
+*.part
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 浏览器/系统文件
+.DS_Store
+state/
+profile/

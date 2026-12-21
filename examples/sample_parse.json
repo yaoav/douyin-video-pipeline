@@ -1,0 +1,51 @@
+{
+  "id": "0000000000000000000",
+  "sec": 420,
+  "chars": 1800,
+  "title": "示例：一条交易教学视频的标题",
+  "model": "glm-5.3-flash",
+  "frames": 3,
+  "parse": {
+    "summary": "这是一条用于展示输出结构的示例记录，内容为虚构。",
+    "market": ["通用"],
+    "W": [
+      {
+        "claim": "示例断言",
+        "mechanism": "示例解释",
+        "observable": "示例可观察现象",
+        "our_proxy": "示例代理指标",
+        "test": "样本 + 指标 + 失败阈值"
+      }
+    ],
+    "O": [
+      {
+        "feature": "示例特征",
+        "definition": "示例可计算口径",
+        "data_need": "K线可算",
+        "where": "入场"
+      }
+    ],
+    "R": [
+      {
+        "name": "示例规则",
+        "precondition": "示例前置条件",
+        "trigger": "示例触发条件",
+        "direction": "both",
+        "stop": "示例止损",
+        "target": "示例止盈",
+        "risk": "示例仓位",
+        "timeframe_native": "15分钟",
+        "timeframe_portable": "15分钟",
+        "port_level": "原生",
+        "falsifiable": "示例证伪方式",
+        "quote": "示例原文片段"
+      }
+    ],
+    "E": [
+      {"rule": "示例条目", "value": "示例数值", "type": "hard"}
+    ],
+    "charts": [
+      {"t": 0, "chart_type": "K线", "symbol": "示例品种", "timeframe": "15分钟", "note": "示例说明"}
+    ]
+  }
+}
